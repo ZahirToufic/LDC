@@ -1,0 +1,18 @@
+dn: uid=21-10600,ou=People,dc=ldc,dc=usb,dc=ve
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+objectClass: top
+uid: 21-10600
+cn: Zahir Saad
+givenName: Zahir
+sn: Saad
+loginShell: /bin/bash
+uidNumber: 5500
+mail: zahir@ldc.usb.ve
+homeDirectory: /home/zahir
+gidNumber: 1115
+gecos: LDC - Zahir Saad
+userPassword: {CRYPT}$6$Yz1YceCWIN2v4rEv$rPExV7B8.H0erNCV46s7jA6cDie4ZPik3/sdZ98ogTA.o8Xlhl.lmzqlQ/pJR44my3oSpx7zHRNaVz5B6dQoF1
+shadowMax: 99999
+shadowWarning: 7

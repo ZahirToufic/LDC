@@ -1,0 +1,9 @@
+dn: cn=3h,ou=Groups,dc=ldc,dc=usb,dc=ve
+changetype: modify
+add: memberUid
+memberUid: 21-10600
+
+dn: cn=ldc,ou=Groups,dc=ldc,dc=usb,dc=ve
+changetype: modify
+add: memberUid
+memberUid: 21-10600
